@@ -1,151 +1,98 @@
-# 🏛️ CGM — Cadastro Geral de Munícipes e Ouvidoria Municipal
+# 🎸 Shalon Music — Plataforma Digital de Instrumentos Musicais
 
-**Sistema de gestão de cadastros, manifestações e atendimentos municipais.**
+**Site institucional, catálogo digital e plataforma de apoio às operações comerciais da Shalon Music.**
 
-O CGM é um sistema desenvolvido com a proposta de centralizar informações de munícipes e organizar os processos de atendimento da Ouvidoria Municipal.
+O projeto Shalon Music consiste no desenvolvimento de uma plataforma web voltada à presença digital e às operações comerciais de uma loja de instrumentos musicais.
 
-A plataforma busca integrar cadastro de cidadãos, abertura de solicitações, gerenciamento de protocolos e encaminhamento de demandas entre diferentes secretarias municipais, proporcionando maior organização, rastreabilidade e eficiência nos atendimentos.
+A solução reúne apresentação institucional, catálogo de produtos, canais de comunicação e recursos digitais para facilitar a experiência dos clientes, aproximando a loja do público por meio da tecnologia.
 
-O projeto utiliza conceitos de Engenharia de Software, desenvolvimento web, gerenciamento de bancos de dados e controle de acesso, com evolução incremental de funcionalidades.
-
----
-
-## 🎯 Objetivos do projeto
-
-- Centralizar informações cadastrais dos munícipes.
-- Disponibilizar um identificador único para cada cidadão.
-- Organizar manifestações, solicitações e atendimentos.
-- Gerenciar protocolos e tickets de atendimento.
-- Encaminhar demandas às secretarias responsáveis.
-- Controlar prioridades e etapas de atendimento.
-- Manter o histórico de movimentações e alterações.
-- Disponibilizar indicadores para acompanhamento da gestão.
-- Preparar a estrutura para futuras integrações e recursos de Inteligência Artificial.
+Além da divulgação de produtos, a plataforma busca centralizar informações comerciais e oferecer funcionalidades que apoiam o processo de consulta, atendimento, vendas e entrega.
 
 ---
 
-## 🚀 Funcionalidades implementadas no protótipo
+## 🚀 Funcionalidades
 
-### 🔐 Autenticação e controle de acesso
+### 🛍️ Catálogo e produtos
 
-- Autenticação de usuários.
-- Identificação do usuário autenticado.
-- Controle inicial de perfis de acesso.
-- Gerenciamento de sessão durante a utilização do sistema.
+- Catálogo digital de instrumentos musicais e equipamentos.
+- Organização de produtos por categorias.
+- Apresentação de informações dos produtos.
+- Consulta de produtos disponíveis.
+- Navegação por diferentes categorias de instrumentos e acessórios.
 
-### 👥 Cadastro Geral de Munícipes
+### 🤖 Inteligência Artificial
 
-- Cadastro e consulta de munícipes.
-- Geração de identificador CGM.
-- Organização de informações cadastrais.
-- Registro de dados de contato.
-- Organização de informações de endereço.
-- Associação de munícipes aos atendimentos.
+- Integração de recursos de Inteligência Artificial.
+- Assistência digital para interação com visitantes.
+- Apoio à consulta de informações e produtos.
+- Experiência de atendimento mais interativa.
 
-### 🎫 Gestão de protocolos e atendimentos
+### 📲 Comunicação e atendimento
 
-- Abertura de novos atendimentos.
-- Geração automática de protocolos.
-- Associação de solicitações aos respectivos munícipes.
-- Registro de assuntos e descrições.
-- Encaminhamento para secretarias responsáveis.
-- Organização por equipes.
-- Definição de prioridades.
-- Acompanhamento do status dos atendimentos.
-- Registro e acompanhamento de prazos (SLA).
-- Histórico de movimentações dos protocolos.
+- Integração com WhatsApp para contato direto.
+- Acesso ao Instagram oficial da loja.
+- Informações institucionais e canais de atendimento.
+- Localização da loja para facilitar visitas presenciais.
 
-### 📊 Dashboard e indicadores
+### 🚚 Recursos comerciais e entrega
 
-- Visão geral dos atendimentos.
-- Indicadores de protocolos por situação.
-- Visualização de atendimentos recentes.
-- Organização de informações para acompanhamento administrativo.
+- Informações relacionadas às condições de venda.
+- Recursos de apoio ao processo de compra.
+- Informações sobre entrega e atendimento ao cliente.
+- Organização da experiência de compra em ambiente digital.
 
----
+### 🏪 Presença digital
 
-## 🏗️ Arquitetura e tecnologias
-
-O protótipo utiliza uma arquitetura organizada em três camadas principais, separando a interface de usuário, a lógica de aplicação e a persistência dos dados.
-
-```text
-┌─────────────────────────────┐
-│          FRONTEND           │
-│                             │
-│      HTML / CSS / JS        │
-└──────────────┬──────────────┘
-               │
-               │ Comunicação HTTP / API
-               ▼
-┌─────────────────────────────┐
-│           BACKEND           │
-│                             │
-│           Python            │
-│                             │
-│   Regras de negócio e       │
-│   processamento de dados    │
-└──────────────┬──────────────┘
-               │
-               │ Persistência
-               ▼
-┌─────────────────────────────┐
-│        BANCO DE DADOS       │
-│                             │
-│            SQLite           │
-└─────────────────────────────┘
-```
-
-### Tecnologias utilizadas
-
-- **Python:** desenvolvimento da lógica de aplicação.
-- **HTML5:** estruturação das interfaces.
-- **CSS3:** estilização e apresentação visual.
-- **JavaScript:** interatividade e funcionalidades da interface.
-- **SQLite:** armazenamento e gerenciamento de dados.
-- **HTTP / APIs:** comunicação entre as camadas da aplicação.
+- Página institucional da loja.
+- Identidade visual da Shalon Music.
+- Apresentação da empresa e de seus produtos.
+- Interface responsiva para diferentes dispositivos.
 
 ---
 
-## 🔒 Segurança e privacidade
+## 🧠 Tecnologias utilizadas
 
-A segurança e a proteção das informações são aspectos importantes para um sistema de gestão municipal.
-
-O projeto contempla conceitos de:
-
-- Autenticação de usuários.
-- Controle de permissões.
-- Organização de acessos por perfil.
-- Proteção de informações cadastrais.
-- Rastreabilidade das movimentações dos atendimentos.
-
-A publicação deste repositório deve utilizar exclusivamente código e materiais autorizados para divulgação, sem dados pessoais ou informações internas da administração municipal.
+- Python
+- Desenvolvimento Web
+- HTML5
+- CSS3
+- JavaScript
+- Banco de Dados
+- Integração com APIs
+- Inteligência Artificial
 
 ---
 
-## 🔮 Evolução e possibilidades futuras
+## 🎯 Objetivo do projeto
 
-O projeto possui possibilidades de expansão, incluindo:
+O objetivo da plataforma é modernizar a presença digital da Shalon Music, facilitar o acesso ao catálogo de produtos e melhorar a comunicação entre a loja e seus clientes.
 
-- 🔐 Aprimoramento da autenticação e dos mecanismos de segurança.
-- 📱 Evolução para uma experiência mobile e PWA.
-- 📄 Geração de documentos e comprovantes de protocolo.
-- 🔎 Consulta e acompanhamento de solicitações.
-- 📅 Módulo de agendamentos.
-- 📈 Ampliação dos dashboards e indicadores gerenciais.
-- 🤖 Inteligência Artificial para classificação e encaminhamento de manifestações.
-- ⭐ Avaliação da qualidade dos atendimentos.
-- 🔔 Notificações e alertas de prazos.
+A proposta é integrar recursos tecnológicos às operações de uma loja física, tornando a experiência de consulta, atendimento e compra mais prática e organizada.
+
+---
+
+## 🔮 Evoluções futuras
+
+- Aprimoramento do assistente de Inteligência Artificial.
+- Expansão do catálogo digital.
+- Melhorias na gestão de produtos e estoque.
+- Evolução dos recursos de vendas e entregas.
+- Aprimoramento da experiência mobile.
+- Ampliação das ferramentas de gestão comercial.
+- Novas integrações com serviços e plataformas externas.
 
 ---
 
 ## 👨‍💻 Desenvolvimento
 
-Projeto desenvolvido no contexto de experiência prática em Engenharia de Software, envolvendo análise de requisitos, desenvolvimento web, modelagem de dados, implementação de funcionalidades e evolução de sistemas.
-
 **Desenvolvimento:** Roberth Serrazine
 
-**Área:** Engenharia de Software | Desenvolvimento Web | Sistemas de Informação
+**Projeto:** Shalon Music
+
+**Área:** Desenvolvimento Web | Inteligência Artificial | Comércio Digital
+
+Este projeto representa a aplicação prática da Engenharia de Software na criação de soluções para necessidades reais de uma operação comercial.
 
 ---
 
-*Tecnologia aplicada à gestão pública, organização de informações e melhoria dos serviços ao cidadão.*
+*Conectando música, tecnologia e experiência digital.* 🎸
