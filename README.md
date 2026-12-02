@@ -1,98 +1,22 @@
-# 🎸 Shalon Music — Plataforma Digital de Instrumentos Musicais
+# Shalon Music — nova versão visual
 
-**Site institucional, catálogo digital e plataforma de apoio às operações comerciais da Shalon Music.**
+Esta versão reorganiza a interface mantendo a identidade visual oficial da Shalon Music, o catálogo existente, os números de contato, o Instagram, a localização, a busca, filtros e a estrutura Flask/PWA.
 
-O projeto Shalon Music consiste no desenvolvimento de uma plataforma web voltada à presença digital e às operações comerciais de uma loja de instrumentos musicais.
+## Executar localmente
+1. Instale Python 3.10 ou superior.
+2. No terminal, execute `pip install -r requirements.txt`.
+3. Execute `python app.py`.
+4. Abra `http://127.0.0.1:5000`.
 
-A solução reúne apresentação institucional, catálogo de produtos, canais de comunicação e recursos digitais para facilitar a experiência dos clientes, aproximando a loja do público por meio da tecnologia.
+## Estrutura importante
+- `app.py`: aplicação Flask e endpoint do catálogo.
+- `data/catalog.json`: produtos, contatos, Instagram e localização.
+- `templates/index.html`: página principal.
+- `static/css/style.css`: identidade visual e responsividade.
+- `static/js/app.js`: busca, filtros, WhatsApp e ajuda de catálogo.
+- `static/brand/shalon-logo.png`: logo oficial preservada, sem alteração.
 
-Além da divulgação de produtos, a plataforma busca centralizar informações comerciais e oferecer funcionalidades que apoiam o processo de consulta, atendimento, vendas e entrega.
+## Publicar no PythonAnywhere
+Envie os arquivos para a pasta do projeto, mantendo a estrutura de diretórios. Confira no painel Web se o caminho do código e o arquivo WSGI apontam para esta pasta. Faça backup da versão atual antes de substituir arquivos.
 
----
-
-## 🚀 Funcionalidades
-
-### 🛍️ Catálogo e produtos
-
-- Catálogo digital de instrumentos musicais e equipamentos.
-- Organização de produtos por categorias.
-- Apresentação de informações dos produtos.
-- Consulta de produtos disponíveis.
-- Navegação por diferentes categorias de instrumentos e acessórios.
-
-### 🤖 Inteligência Artificial
-
-- Integração de recursos de Inteligência Artificial.
-- Assistência digital para interação com visitantes.
-- Apoio à consulta de informações e produtos.
-- Experiência de atendimento mais interativa.
-
-### 📲 Comunicação e atendimento
-
-- Integração com WhatsApp para contato direto.
-- Acesso ao Instagram oficial da loja.
-- Informações institucionais e canais de atendimento.
-- Localização da loja para facilitar visitas presenciais.
-
-### 🚚 Recursos comerciais e entrega
-
-- Informações relacionadas às condições de venda.
-- Recursos de apoio ao processo de compra.
-- Informações sobre entrega e atendimento ao cliente.
-- Organização da experiência de compra em ambiente digital.
-
-### 🏪 Presença digital
-
-- Página institucional da loja.
-- Identidade visual da Shalon Music.
-- Apresentação da empresa e de seus produtos.
-- Interface responsiva para diferentes dispositivos.
-
----
-
-## 🧠 Tecnologias utilizadas
-
-- Python
-- Desenvolvimento Web
-- HTML5
-- CSS3
-- JavaScript
-- Banco de Dados
-- Integração com APIs
-- Inteligência Artificial
-
----
-
-## 🎯 Objetivo do projeto
-
-O objetivo da plataforma é modernizar a presença digital da Shalon Music, facilitar o acesso ao catálogo de produtos e melhorar a comunicação entre a loja e seus clientes.
-
-A proposta é integrar recursos tecnológicos às operações de uma loja física, tornando a experiência de consulta, atendimento e compra mais prática e organizada.
-
----
-
-## 🔮 Evoluções futuras
-
-- Aprimoramento do assistente de Inteligência Artificial.
-- Expansão do catálogo digital.
-- Melhorias na gestão de produtos e estoque.
-- Evolução dos recursos de vendas e entregas.
-- Aprimoramento da experiência mobile.
-- Ampliação das ferramentas de gestão comercial.
-- Novas integrações com serviços e plataformas externas.
-
----
-
-## 👨‍💻 Desenvolvimento
-
-**Desenvolvimento:** Roberth Serrazine
-
-**Projeto:** Shalon Music
-
-**Área:** Desenvolvimento Web | Inteligência Artificial | Comércio Digital
-
-Este projeto representa a aplicação prática da Engenharia de Software na criação de soluções para necessidades reais de uma operação comercial.
-
----
-
-*Conectando música, tecnologia e experiência digital.* 🎸
+Os preços que estiverem nulos continuarão aparecendo como “Consulte o preço”. A ajuda de catálogo é uma busca guiada, não uma IA generativa conectada.

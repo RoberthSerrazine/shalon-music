@@ -1,0 +1,24 @@
+{
+  "name": "Shalon Music",
+  "short_name": "Shalon",
+  "description": "Instrumentos musicais, áudio e acessórios na Shalon Music.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#11100d",
+  "theme_color": "#11100d",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/static/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/static/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

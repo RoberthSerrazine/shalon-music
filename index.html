@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11100d">
+  <meta name="description" content="Instrumentos musicais, áudio e acessórios na Shalon Music. Consulte disponibilidade e preços pelo WhatsApp.">
+  <title>Shalon Music | Seu som, sua história</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="apple-touch-icon" href="/static/icons/icon-192.png">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span> SUA PRÓXIMA IDEIA MUSICAL COMEÇA AQUI</div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Shalon Music - início"><img src="/static/brand/shalon-logo.png" alt="Shalon Music" class="brand-logo"></a>
+    <nav class="desktop-nav" aria-label="Navegação principal"><a href="#catalogo">Catálogo</a><a href="#sobre">A loja</a><a href="#contato">Contato</a></nav>
+    <div class="top-actions">
+      <a id="instagramBtn" class="social-link" href="https://instagram.com/shalon_music" target="_blank" rel="noreferrer">Instagram <span>↗</span></a>
+      <button id="whatsappBtn" class="button button-gold button-small">Falar com a loja <span>↗</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> INSTRUMENTOS · ÁUDIO · ACESSÓRIOS</p>
+        <h1>O som que você<br>imagina. <em>Começa aqui.</em></h1>
+        <p class="hero-text">Do primeiro acorde ao próximo palco: encontre instrumentos e equipamentos para tirar suas ideias do papel e colocar música no mundo.</p>
+        <div class="hero-actions"><a href="#catalogo" class="button button-gold">Explorar catálogo <span>↘</span></a><button id="locationHeroBtn" class="button button-outline">Encontrar a loja <span>↗</span></button></div>
+        <div class="hero-note"><span class="note-icon">♫</span><span><strong>Atendimento de verdade.</strong><br>Consulte disponibilidade direto com a gente.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Detalhe gráfico inspirado em música">
+        <div class="art-glow"></div><div class="art-ring ring-one"></div><div class="art-ring ring-two"></div>
+        <div class="sound-mark">♫</div><div class="art-caption"><span>SHALON MUSIC</span><span>FEITA PRA QUEM VIVE SOM</span></div>
+        <div class="art-sticker">SINTA<br>O SOM.</div>
+      </div>
+      <div class="hero-bottom"><span>01 / ENCONTRE SEU SOM</span><span class="scroll-cue">ROLE PARA DESCOBRIR <span>↓</span></span></div>
+    </section>
+
+    <section class="value-strip" aria-label="Diferenciais"><div><span class="value-number">01</span><span><strong>Instrumentos</strong><small>Para cada fase musical</small></span></div><div><span class="value-number">02</span><span><strong>Equipamentos</strong><small>Seu som do seu jeito</small></span></div><div><span class="value-number">03</span><span><strong>Atendimento direto</strong><small>Tire suas dúvidas com a loja</small></span></div></section>
+
+    <section id="catalogo" class="catalog-section">
+      <div class="section-heading"><div><p class="eyebrow">ESCOLHA SEU EQUIPAMENTO</p><h2>Encontre o <em>seu som.</em></h2></div><p class="section-description">Explore as categorias, pesquise um produto e consulte preço e disponibilidade com a nossa equipe.</p></div>
+      <div class="catalog-tools"><label class="search-wrap"><span class="search-icon">⌕</span><input id="search" type="search" placeholder="Buscar guitarra, corda, pedal..." autocomplete="off" aria-label="Buscar produtos"><kbd>⌘ K</kbd></label><span id="resultCount" class="result-count"></span></div>
+      <div id="filters" class="filters" aria-label="Filtrar categorias"></div>
+      <div id="catalog" class="catalog" aria-live="polite"><div class="loading-state">Preparando o catálogo...</div></div>
+    </section>
+
+    <section id="sobre" class="about-section"><div class="about-symbol">♫</div><div><p class="eyebrow">MAIS QUE EQUIPAMENTO</p><h2>Seu projeto merece<br><em>um grande som.</em></h2></div><p class="about-copy">A Shalon Music conecta músicos aos instrumentos e acessórios que fazem a diferença. Não sabe exatamente o que precisa? Chama a gente: vamos encontrar uma opção que combine com seu som e seu momento.</p><button id="helpBtn" class="button button-dark">Me ajuda a escolher <span>↗</span></button></section>
+
+    <section id="contato" class="contact-section"><div><p class="eyebrow">BORA CONVERSAR?</p><h2>Tem dúvida?<br><em>Chama a Shalon.</em></h2><p>Consulte preços, disponibilidade, formas de pagamento e encontre o equipamento certo para você.</p></div><div class="contact-actions"><button id="whatsappBottomBtn" class="button button-gold">Conversar no WhatsApp <span>↗</span></button><a id="locationBtn" class="button button-outline" target="_blank" rel="noreferrer">Ver localização <span>↗</span></a><a id="instagramBottomBtn" class="button button-outline" href="https://instagram.com/shalon_music" target="_blank" rel="noreferrer">Seguir no Instagram <span>↗</span></a></div></section>
+  </main>
+
+  <footer class="footer"><a href="/" class="footer-brand"><img src="/static/brand/shalon-logo.png" alt="Shalon Music"></a><span>Instrumentos · Acessórios · Áudio · Paixão pela música</span><div class="footer-contacts"><a id="footerWhatsapp" href="#contato">WhatsApp loja</a><a id="footerFinance" href="#contato">Financeiro</a></div><small>© <span id="year"></span> Shalon Music. Todos os direitos reservados.</small></footer>
+
+  <dialog id="helpDialog" class="help-dialog"><div class="dialog-head"><div><p class="eyebrow">ATENDIMENTO SHALON</p><h3>Vamos achar seu som.</h3></div><button id="closeHelp" class="close-button" aria-label="Fechar">×</button></div><p class="dialog-intro">Me conta o que você está procurando. Posso localizar itens do catálogo para você consultar com a loja.</p><div id="chat" class="chat"><div class="message assistant-message">Fala! 🎸 Você procura instrumento, acessório ou equipamento de áudio?</div></div><form id="chatForm" class="chat-row"><input id="chatInput" placeholder="Ex.: cordas para violão..." autocomplete="off" aria-label="O que você procura?"><button class="button button-gold" type="submit">Enviar</button></form></dialog>
+  <script src="/static/js/app.js"></script>
+  <script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("/service-worker.js").catch(() => {});</script>
+</body>
+</html>

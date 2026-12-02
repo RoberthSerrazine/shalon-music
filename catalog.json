@@ -1,0 +1,389 @@
+{
+  "store": {
+    "name": "Shalon Music",
+    "instagram": "https://instagram.com/shalon_music",
+    "whatsapp": "5524992175650",
+    "note": "O WhatsApp pode ser configurado em data/catalog.json.",
+    "whatsappFinanceiro": "5524992997699",
+    "mapsQuery": "Shalon Music Mendes RJ",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shalon%20Music%20Mendes%20RJ",
+    "catalogVersion": "V5"
+  },
+  "categories": [
+    {
+      "id": "guitarras",
+      "name": "Guitarras",
+      "items": [
+        {
+          "name": "Fender Telecaster",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "Memphis LP",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "Golden LP",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "Condor Strato",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "Strato MXT",
+          "variant": "",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "contrabaixos",
+      "name": "Contrabaixos",
+      "items": [
+        {
+          "name": "Giannini Jazz Bass",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "De Oliveira Luthier",
+          "variant": "",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "teclados",
+      "name": "Teclados",
+      "items": [
+        {
+          "name": "MXT MT5000",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "Yamaha PSR 360",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "MXT MT4500",
+          "variant": "",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "mesas-de-som",
+      "name": "Mesas de som",
+      "items": [
+        {
+          "name": "Starmix 16 canais",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "MXT 8 canais",
+          "variant": "",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "violoes",
+      "name": "Violões",
+      "items": [
+        {
+          "name": "Hofma — Aço",
+          "variant": "",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "viola",
+      "name": "Viola",
+      "items": [
+        {
+          "name": "Giannini — 10 cordas",
+          "variant": "",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "ukulele",
+      "name": "Ukulele",
+      "items": [
+        {
+          "name": "Marques Soprano",
+          "variant": "",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "violino",
+      "name": "Violino",
+      "items": [
+        {
+          "name": "Giannini 4/4",
+          "variant": "",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "baterias",
+      "name": "Baterias",
+      "items": [
+        {
+          "name": "MXT",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "RMV",
+          "variant": "",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "caixas",
+      "name": "Caixas e amplificação",
+      "items": [
+        {
+          "name": "VOX Valvetronix — Caixa / guitarra",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "Meteoro Thor — Caixa / guitarra",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "Borne Vorax 12100 — Caixa / guitarra",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "Demolidor Machintec — Bass",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "MXT 600W — PA ativa/passiva",
+          "variant": "",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "cordas-guitarra",
+      "name": "Cordas — guitarra",
+      "items": [
+        {
+          "name": "Ernie Ball — 0.10",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "SG — 0.10",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "SG — 0.09",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "Orphe — 0.9",
+          "variant": "",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "cordas-violao",
+      "name": "Cordas — violão",
+      "items": [
+        {
+          "name": "SG — 0.10",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "Ziko — 0.11",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "D’Addario — 0.11",
+          "variant": "",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "cordas-cavaco",
+      "name": "Cordas — cavaquinho",
+      "items": [
+        {
+          "name": "SG — 0.29",
+          "variant": "",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "cordas-nylon",
+      "name": "Cordas — nylon",
+      "items": [
+        {
+          "name": "Giannini G.E.W. — tensão média",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "Ernie Ball — tensão média",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "SG — tensão alta",
+          "variant": "",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "cordas-baixo",
+      "name": "Cordas — baixo",
+      "items": [
+        {
+          "name": "Elixir — 0.50",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "Elixir — 0.45",
+          "variant": "",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "pedais",
+      "name": "Pedais e efeitos",
+      "items": [
+        {
+          "name": "Tri Efx - Overtone",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "Analog Delay — Joyo",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "Digital Chorus — Greatone",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "ZOOM — Pedaleira multiefeitos",
+          "variant": "",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "percussao",
+      "name": "Percussão",
+      "items": [
+        {
+          "name": "Pandeirolas — multicoloridas",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "Jogo de pratos Waldman",
+          "variant": "",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "microfones",
+      "name": "Microfones",
+      "items": [
+        {
+          "name": "MXT — condensador",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "Waldman — dinâmico",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "Shure — dinâmico",
+          "variant": "",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "cabos",
+      "name": "Cabos e conexões",
+      "items": [
+        {
+          "name": "Cabo P10 — diversos",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "Cabo XLR / XLR",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "Cabo XLR / P10",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "Cabo de via de fone",
+          "variant": "",
+          "price": null
+        }
+      ]
+    },
+    {
+      "id": "direct-box",
+      "name": "Direct Box",
+      "items": [
+        {
+          "name": "Santo Ângelo — Direct Box",
+          "variant": "",
+          "price": null
+        },
+        {
+          "name": "Beringher — DI100",
+          "variant": "",
+          "price": null
+        }
+      ]
+    }
+  ]
+}
